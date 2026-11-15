@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cke0gxn00xiji" path="res://Tesoro_Sage_FantasyAdventure/Scenes/HUD/HealthBar.tscn" id="3_4frqq"]
 [ext_resource type="PackedScene" uid="uid://cmuknvmn604cd" path="res://Tesoro_Sage_FantasyAdventure/Scenes/Characters/Blob/Blob.tscn" id="4_pupx1"]
 [ext_resource type="PackedScene" uid="uid://bnkc7ld2q82yy" path="res://Tesoro_Sage_FantasyAdventure/Scenes/Characters/Blob/BlobSpawner.tscn" id="5_1gsnn"]
-[ext_resource type="Script" uid="uid://bpyplvobys7db" path="res://Tesoro_Sage_FantasyAdventure/Scenes/Levels/minimap.gd" id="6_uhhju"]
+[ext_resource type="Script" uid="uid://bpyplvobys7db" path="res://Tesoro_Sage_FantasyAdventure/Scripts/minimap.gd" id="6_uhhju"]
 [ext_resource type="Texture2D" uid="uid://cxnhjkmj4o804" path="res://Tesoro_Sage_FantasyAdventure/Assets/Art/Badges&Icons/40_a.PNG" id="7_v0fs8"]
 
 [node name="MainGameLvl" type="Node2D" unique_id=1953114883]
@@ -61,3 +61,5 @@ offset_right = 512.0
 offset_bottom = 512.0
 texture = ExtResource("7_v0fs8")
 metadata/_edit_use_anchors_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=212180958]
