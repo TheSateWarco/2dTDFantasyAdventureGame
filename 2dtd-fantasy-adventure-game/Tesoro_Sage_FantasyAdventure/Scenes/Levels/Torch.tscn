@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://c14iko8c30ns1"]
+
+[ext_resource type="Texture2D" uid="uid://co4d01y7ticms" path="res://Tesoro_Sage_FantasyAdventure/Assets/Art/Badges&Icons/torch_unlit.png" id="1_hdjhl"]
+[ext_resource type="Script" uid="uid://dkhlh8rkp1rl8" path="res://Tesoro_Sage_FantasyAdventure/Scenes/Levels/TOrchFLicker.gd" id="1_r33hj"]
+[ext_resource type="Texture2D" uid="uid://bmatc6nga61rp" path="res://Tesoro_Sage_FantasyAdventure/Assets/Art/Badges&Icons/Fogo_1.png" id="2_5ipe0"]
+[ext_resource type="Shader" uid="uid://dsr47e5clo0h3" path="res://Tesoro_Sage_FantasyAdventure/Assets/Art/Backgrounds/flameFlicker.gdshader" id="2_r33hj"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8rskd"]
+shader = ExtResource("2_r33hj")
+shader_parameter/flicker = 0.0870000041325
+shader_parameter/sway_amount = 0.0290000013775
+shader_parameter/sway_speed = 4.9130002333675
+shader_parameter/glow_boost = 0.4750000225625
+
+[sub_resource type="Gradient" id="Gradient_hdjhl"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_l20gf"]
+gradient = SubResource("Gradient_hdjhl")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Torch" type="Node2D" unique_id=669879455]
+script = ExtResource("1_r33hj")
+
+[node name="Bracket" type="Sprite2D" parent="." unique_id=1616936628]
+texture = ExtResource("1_hdjhl")
+
+[node name="Flame" type="Sprite2D" parent="." unique_id=1883984014]
+material = SubResource("ShaderMaterial_8rskd")
+position = Vector2(-17.000002, -27.000004)
+scale = Vector2(0.11324459, 0.11447923)
+texture = ExtResource("2_5ipe0")
+
+[node name="TorchLight" type="PointLight2D" parent="." unique_id=1757059344]
+color = Color(1, 0.7019608, 0.4, 1)
+energy = 1.2
+shadow_enabled = true
+shadow_filter = 1
+shadow_filter_smooth = 1.5
+texture = SubResource("GradientTexture2D_l20gf")
+texture_scale = 1.5
